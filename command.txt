@@ -1,0 +1,12 @@
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/alaminhassanshanto-sudo/my-first-gitgub.git
+git push -u origin main
+
+
+after writing code create "new terminal" and give these below command step by step 
+1.git init..... means initialization of git. it have to do one time must for every project
+2.(git add .)...... means add all file
